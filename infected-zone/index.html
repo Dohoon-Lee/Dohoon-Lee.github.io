@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infected Zone - Presskit</title>
+    <style>
+        :root {
+            --bg-color: #0b0b0b;
+            --text-main: #e0e0e0;
+            --accent-1: #d32f2f; /* Red */
+            --accent-2: #f57c00; /* Orange */
+            --font-main: "Courier New", Courier, monospace;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            font-family: var(--font-main);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        h1, h2, h3, h4 {
+            color: var(--accent-1);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        a {
+            color: var(--accent-2);
+            text-decoration: none;
+        }
+        
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+
+        .hero {
+            width: 100%;
+            text-align: center;
+            border-bottom: 2px solid var(--accent-1);
+            padding-bottom: 40px;
+            margin-bottom: 20px;
+        }
+
+        .hero img.feature {
+            width: 100%;
+            max-width: 800px;
+            height: auto;
+            border: 2px solid var(--accent-1);
+        }
+
+        .hero-logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .hero-logo img {
+            width: 100px;
+            height: 100px;
+            border-radius: 20px;
+            border: 2px solid var(--accent-2);
+        }
+
+        .tagline {
+            font-size: 1.2rem;
+            color: var(--accent-2);
+            margin: 20px 0;
+        }
+
+        .factsheet {
+            flex: 1;
+            min-width: 250px;
+            background-color: #151515;
+            padding: 20px;
+            border: 1px solid var(--accent-1);
+        }
+
+        .factsheet h3 {
+            border-bottom: 1px solid var(--accent-1);
+            padding-bottom: 10px;
+        }
+
+        .factsheet ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .factsheet li {
+            margin-bottom: 10px;
+        }
+
+        .factsheet li strong {
+            display: block;
+            color: var(--accent-2);
+        }
+
+        .content {
+            flex: 3;
+            min-width: 300px;
+        }
+
+        .bilingual {
+            margin-bottom: 30px;
+            padding: 15px;
+            border-left: 3px solid var(--accent-2);
+            background-color: rgba(245, 124, 0, 0.05);
+        }
+
+        .lang-kr {
+            margin-bottom: 15px;
+        }
+        
+        .lang-en {
+            opacity: 0.9;
+        }
+
+        .screenshots {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .screenshots img {
+            width: 100%;
+            max-width: 300px;
+            height: auto;
+            border: 1px solid var(--accent-1);
+            transition: transform 0.2s;
+        }
+
+        .screenshots img:hover {
+            transform: scale(1.02);
+            border-color: var(--accent-2);
+        }
+
+        .btn-download {
+            display: inline-block;
+            background-color: var(--accent-1);
+            color: #fff;
+            padding: 15px 30px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            border: 2px solid var(--accent-2);
+            border-radius: 5px;
+            margin-top: 20px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .btn-download:hover {
+            background-color: var(--accent-2);
+            color: #000;
+            text-decoration: none;
+        }
+
+        footer {
+            width: 100%;
+            text-align: center;
+            border-top: 1px solid var(--accent-1);
+            padding-top: 20px;
+            margin-top: 40px;
+            color: #888;
+        }
+
+        .terminal-prompt::before {
+            content: ">_ ";
+            color: var(--accent-2);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Hero Section -->
+        <div class="hero">
+            <img src="assets/feature-graphic-1024x500.png" alt="Infected Zone Feature Graphic" class="feature">
+            <div class="hero-logo">
+                <img src="assets/app-icon-512.png" alt="Infected Zone Icon">
+                <h1>Infected Zone</h1>
+            </div>
+            <p class="tagline terminal-prompt">AI-powered zombie survival text RPG</p>
+            <p class="tagline terminal-prompt">AI가 생성하는 매번 다른 이야기의 텍스트 좀비 생존 RPG</p>
+            
+            <a href="https://play.google.com/store/apps/details?id=com.mero.infectedzone" target="_blank" class="btn-download">
+                Download on Google Play
+            </a>
+        </div>
+
+        <!-- Factsheet Sidebar -->
+        <div class="factsheet">
+            <h3>Factsheet</h3>
+            <ul>
+                <li><strong>Developer:</strong> MERO</li>
+                <li><strong>Publisher:</strong> MERO</li>
+                <li><strong>Platform:</strong> Android (Google Play)</li>
+                <li><strong>Genre:</strong> Text RPG, Survival, AI</li>
+                <li><strong>Price:</strong> Free (with ads)</li>
+                <li><strong>Languages:</strong> 13 Languages Supported</li>
+                <li><strong>Contact:</strong> <a href="mailto:contact@mero.dev">contact@mero.dev</a></li>
+            </ul>
+        </div>
+
+        <!-- Main Content -->
+        <div class="content">
+            <h2><span class="terminal-prompt"></span>Description / 게임 소개</h2>
+            <div class="bilingual">
+                <div class="lang-kr">
+                    <strong>[KR]</strong><br>
+                    'Infected Zone'은 Gemini AI가 실시간으로 스토리를 생성하여 매번 새로운 플레이 경험을 제공하는 텍스트 기반의 좀비 생존 RPG입니다. 
+                    플레이어는 어둡고 위험한 감염 구역에서 자원을 탐색하고, 무기를 제작하며, 생존을 위한 끊임없는 선택을 내려야 합니다.
+                    생존자, 연구원, 경비원 등 다양한 시나리오와 멀티 엔딩을 제공합니다.
+                </div>
+                <div class="lang-en">
+                    <strong>[EN]</strong><br>
+                    'Infected Zone' is an AI-powered, text-based zombie survival RPG where Gemini AI generates dynamic stories, ensuring every playthrough is unique. 
+                    Navigate a dark, dangerous infected zone, scavenge for resources, craft weapons, and make critical choices to survive. 
+                    Features various scenarios like Survivor, Researcher, and Guard, leading to multiple different endings.
+                </div>
+            </div>
+
+            <h2><span class="terminal-prompt"></span>Key Features / 주요 특징</h2>
+            <div class="bilingual">
+                <div class="lang-kr">
+                    <ul>
+                        <li><strong>AI 생성 스토리:</strong> 매번 달라지는 이벤트와 텍스트로 무한한 리플레이 가치 제공</li>
+                        <li><strong>깊이 있는 생존 시스템:</strong> 아이템 제작, 전투, 잠입 등 다양한 생존 전략</li>
+                        <li><strong>일일 도전 모드:</strong> 전 세계 유저와 경쟁하는 글로벌 리더보드</li>
+                        <li><strong>다양한 시나리오:</strong> 생존자, 연구원, 경비원, 침입자, 정비공 등 각기 다른 특성의 직업군</li>
+                        <li><strong>멀티 엔딩:</strong> 당신의 선택에 따라 달라지는 결말</li>
+                        <li><strong>글로벌 지원:</strong> 13개 언어 완벽 지원</li>
+                    </ul>
+                </div>
+                <div class="lang-en">
+                    <ul>
+                        <li><strong>AI-Generated Stories:</strong> Infinite replayability with dynamic events and text every game</li>
+                        <li><strong>Deep Survival Mechanics:</strong> Crafting, intense combat, and stealth strategies</li>
+                        <li><strong>Daily Challenges:</strong> Compete globally on the daily leaderboards</li>
+                        <li><strong>Scenario System:</strong> Play as Survivor, Researcher, Guard, Intruder, or Mechanic</li>
+                        <li><strong>Multiple Endings:</strong> Your choices directly impact the final outcome</li>
+                        <li><strong>Global Support:</strong> Fully localized in 13 languages</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h2><span class="terminal-prompt"></span>Screenshots / 스크린샷</h2>
+            <div class="screenshots">
+                <img src="assets/phone-01-launch.png" alt="Launch Screen">
+                <img src="assets/phone-02-menu.png" alt="Main Menu">
+                <img src="assets/phone-04-gameplay.png" alt="Gameplay">
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <p>&copy; 2026 MERO (com.mero.infectedzone). All rights reserved.</p>
+    </footer>
+</body>
+</html>
